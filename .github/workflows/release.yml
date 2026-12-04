@@ -18,12 +18,12 @@ jobs:
 
     steps:
       - name: Checkout Maker
-        uses: actions/checkout@v6
+        uses: actions/checkout@v6.1.0
         with:
           fetch-depth: 0
 
       - name: Setup Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v6.5.0
         with:
           node-version: '24'
 
@@ -37,7 +37,7 @@ jobs:
         run: npx semantic-release@25
 
       - name: Checkout Maker deploys branch in .dist directory
-        uses: actions/checkout@v6
+        uses: actions/checkout@v6.1.0
         with:
           repository: square/maker
           ref: deploys
