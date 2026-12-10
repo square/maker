@@ -22,6 +22,9 @@ workflows:
         - 'actions/checkout@v2.8.0'
     '.github/workflows/stale.yml':
         - 'actions/stale@main'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v2.8.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v2.8.0':
         ref: 'v2.8.0'
@@ -53,6 +56,11 @@ dependencies:
         commit: 'sha1-0723387faaf9b38adef4775cd42cfd5155ed6017'
         owner_id: 4038316
         repo_id: 220418983
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
     'pkg-size/action@develop':
         ref: 'develop'
         commit: 'sha1-7cbd5229062f24aec6543e0b8fd5eb09233bf355'
