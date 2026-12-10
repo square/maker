@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/deploy-styleguide-lab.yml':
         - 'actions/checkout@v2.8.0'
         - 'actions/setup-node@v2.5.2'
-        - 'pretzelhammer/comment-on-pr@master'
+        - 'pretzelhammer/comment-on-pr@v1.3.1'
     '.github/workflows/lint-code.yml':
         - 'actions/checkout@v2.8.0'
         - 'actions/setup-node@v2.5.2'
@@ -14,14 +14,17 @@ workflows:
         - 'amannn/action-semantic-pull-request@v5.5.3'
     '.github/workflows/package-size-report.yml':
         - 'actions/checkout@v2.8.0'
-        - 'pkg-size/action@develop'
+        - 'pkg-size/action@v1.1.1'
     '.github/workflows/release.yml':
         - 'actions/checkout@v6.1.0'
         - 'actions/setup-node@v6.5.0'
     '.github/workflows/remove-styleguide-lab.yml':
         - 'actions/checkout@v2.8.0'
     '.github/workflows/stale.yml':
-        - 'actions/stale@main'
+        - 'actions/stale@v11.0.0'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v2.8.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v2.8.0':
         ref: 'v2.8.0'
@@ -43,9 +46,9 @@ dependencies:
         commit: 'sha1-249970729cb0ef3589644e2896645e5dc5ba9c38'
         owner_id: 44036562
         repo_id: 189476904
-    'actions/stale@main':
-        ref: 'main'
-        commit: 'sha1-3c6b846feaf83b4021f133e36bcf68061f04e1dc'
+    'actions/stale@v11.0.0':
+        ref: 'v11.0.0'
+        commit: 'sha1-4391f3da665fdf50b6810c1a66712fb9ba21aa93'
         owner_id: 44036562
         repo_id: 200437066
     'amannn/action-semantic-pull-request@v5.5.3':
@@ -53,13 +56,18 @@ dependencies:
         commit: 'sha1-0723387faaf9b38adef4775cd42cfd5155ed6017'
         owner_id: 4038316
         repo_id: 220418983
-    'pkg-size/action@develop':
-        ref: 'develop'
-        commit: 'sha1-7cbd5229062f24aec6543e0b8fd5eb09233bf355'
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
+    'pkg-size/action@v1.1.1':
+        ref: 'v1.1.1'
+        commit: 'sha1-a637fb0897b6f14f18e776d8c3dbccb34a1ad27b'
         owner_id: 77809142
         repo_id: 319193032
-    'pretzelhammer/comment-on-pr@master':
-        ref: 'master'
-        commit: 'sha1-86e1fdfe05236417950be3755b308fd916ab0639'
+    'pretzelhammer/comment-on-pr@v1.3.1':
+        ref: 'v1.3.1'
+        commit: 'sha1-b5610c6125a7197eaec80072ea35ef53e1fc6035'
         owner_id: 7769424
         repo_id: 494042371
