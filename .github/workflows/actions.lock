@@ -14,14 +14,14 @@ workflows:
         - 'amannn/action-semantic-pull-request@v5.5.3'
     '.github/workflows/package-size-report.yml':
         - 'actions/checkout@v2.8.0'
-        - 'pkg-size/action@v1.1.1'
+        - 'pkg-size/action@develop'
     '.github/workflows/release.yml':
         - 'actions/checkout@v6.1.0'
         - 'actions/setup-node@v6.5.0'
     '.github/workflows/remove-styleguide-lab.yml':
         - 'actions/checkout@v2.8.0'
     '.github/workflows/stale.yml':
-        - 'actions/stale@v11.0.0'
+        - 'actions/stale@main'
     '.github/workflows/verify-actions-lock.yml':
         - 'actions/checkout@v2.8.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
@@ -46,9 +46,9 @@ dependencies:
         commit: 'sha1-249970729cb0ef3589644e2896645e5dc5ba9c38'
         owner_id: 44036562
         repo_id: 189476904
-    'actions/stale@v11.0.0':
-        ref: 'v11.0.0'
-        commit: 'sha1-4391f3da665fdf50b6810c1a66712fb9ba21aa93'
+    'actions/stale@main':
+        ref: 'main'
+        commit: 'sha1-152511bf5665b908729a0a084621a998f239e366'
         owner_id: 44036562
         repo_id: 200437066
     'amannn/action-semantic-pull-request@v5.5.3':
@@ -61,9 +61,9 @@ dependencies:
         commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
         owner_id: 9919
         repo_id: 1217640442
-    'pkg-size/action@v1.1.1':
-        ref: 'v1.1.1'
-        commit: 'sha1-a637fb0897b6f14f18e776d8c3dbccb34a1ad27b'
+    'pkg-size/action@develop':
+        ref: 'develop'
+        commit: 'sha1-7cbd5229062f24aec6543e0b8fd5eb09233bf355'
         owner_id: 77809142
         repo_id: 319193032
     'pretzelhammer/comment-on-pr@master':
