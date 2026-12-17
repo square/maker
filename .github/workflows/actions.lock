@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/deploy-styleguide-lab.yml':
         - 'actions/checkout@v2.8.0'
         - 'actions/setup-node@v2.5.2'
-        - 'pretzelhammer/comment-on-pr@v1.3.1'
+        - 'pretzelhammer/comment-on-pr@master'
     '.github/workflows/lint-code.yml':
         - 'actions/checkout@v2.8.0'
         - 'actions/setup-node@v2.5.2'
@@ -66,8 +66,8 @@ dependencies:
         commit: 'sha1-a637fb0897b6f14f18e776d8c3dbccb34a1ad27b'
         owner_id: 77809142
         repo_id: 319193032
-    'pretzelhammer/comment-on-pr@v1.3.1':
-        ref: 'v1.3.1'
-        commit: 'sha1-b5610c6125a7197eaec80072ea35ef53e1fc6035'
+    'pretzelhammer/comment-on-pr@master':
+        ref: 'master'
+        commit: 'sha1-86e1fdfe05236417950be3755b308fd916ab0639'
         owner_id: 7769424
         repo_id: 494042371
